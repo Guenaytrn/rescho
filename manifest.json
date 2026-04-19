@@ -1,0 +1,21 @@
+{
+  "name": "Rescho",
+  "short_name": "Rescho",
+  "description": "Kişisel Dashboard — Takvim, Mail, Notlar, Yapılacaklar",
+  "start_url": "/rescho.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a0a0a",
+  "theme_color": "#6366f1",
+  "lang": "tr",
+  "categories": ["productivity", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
