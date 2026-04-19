@@ -1447,11 +1447,11 @@ function initTokenClient(){
 }
 
 function gmailSignIn(){
-  if(!clientId){
+  if(!GOOGLE_CLIENT_ID){
     document.getElementById('gmailClientCheck').style.display='block';
     return;
   }
-  if(!tokenClient){loadGoogleApi();setTimeout(()=>{if(tokenClient)tokenClient.requestAccessToken();else toast('Google API yükleniyor, tekrar dene','err');},2000);return;}
+  if(!tokenClient){loadGoogleApi();setTimeout(()=>{if(tokenClient)tokenClient.requestAccessToken();else toast('Gmail şu an kullanılamıyor','err');},2000);return;}
   closeModal('gmailModal');
   tokenClient.requestAccessToken();
 }
